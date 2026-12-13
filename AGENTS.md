@@ -8,6 +8,7 @@ Read the chosen skill's `SKILL.md` before using it. Resolve its relative paths f
 | --- | --- |
 | Automation ERA reels and project spotlights | `$automationera-reel-template`, `$automationera-motion-v2`, `$project-spotlight-extractor` |
 | Motion graphics and video editing | `$motion-design`, `$remotion-best-practices`, `$hyperframes`, `$video-shotcraft`, `$short-form-edit` |
+| Openly licensed images and audio | `$openverse` |
 | Brand, UI and web design | `$brand`, `$design-system`, `$frontend-design`, `$impeccable` |
 | Planning, debugging and review | `$brainstorming`, `$systematic-debugging`, `$requesting-code-review`, `$verification-before-completion` |
 | Skill discovery and maintenance | `$find-skills`, `$writing-skills` |
