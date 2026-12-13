@@ -1,0 +1,4 @@
+interface:
+  display_name: "MP4 Website"
+  short_description: "Smooth reversible MP4 animations driven by scroll"
+  default_prompt: "Use $mp4-website to create or optimize a scroll-controlled MP4 section with forward and reverse playback."

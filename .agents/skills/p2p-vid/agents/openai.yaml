@@ -1,0 +1,4 @@
+interface:
+  display_name: "P2P vid"
+  short_description: "Create narrated Point to Point surveying reels"
+  default_prompt: "Use $p2p-vid to storyboard a 30-second vertical surveying explainer for Point to Point."

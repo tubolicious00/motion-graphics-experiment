@@ -1,0 +1,14 @@
+{
+  "name": "era1-motion-project",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "preview": "node src/render.cjs preview",
+    "final": "node src/render.cjs final",
+    "cover": "node src/render.cjs cover",
+    "check": "node src/check.cjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  }
+}
