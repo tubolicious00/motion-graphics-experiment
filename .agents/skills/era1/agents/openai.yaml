@@ -1,0 +1,4 @@
+interface:
+  display_name: "ERA1"
+  short_description: "Automation ERA motion graphics for any storyboard"
+  default_prompt: "Use $era1 to create a vertical Automation ERA reel from my topic and storyboard."

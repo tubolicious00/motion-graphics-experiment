@@ -1,0 +1,4 @@
+interface:
+  display_name: "ERA2"
+  short_description: "Create modular reels in the ERA2 studio motion style"
+  default_prompt: "Use $era2 to create a studio-style motion reel for my topic."

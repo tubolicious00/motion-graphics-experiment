@@ -1,0 +1,4 @@
+interface:
+  display_name: "ERA3"
+  short_description: "Automation ERA motion graphics from a supplied brief"
+  default_prompt: "Use $era3 with my topic, script, scenes, durations, and timing."

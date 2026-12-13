@@ -1,0 +1,90 @@
+{
+  "topic": "Client onboarding",
+  "exportName": "Client-Onboarding",
+  "fps": 60,
+  "cover": {
+    "scene": "intake",
+    "at": 2.4
+  },
+  "audio": null,
+  "scenes": [
+    {
+      "id": "intake",
+      "layout": "inbox",
+      "duration": 3,
+      "section": "Client intake",
+      "headline": [
+        "TOO MANY",
+        "LOOSE ENDS?"
+      ],
+      "items": [
+        {
+          "icon": "mail",
+          "title": "New client inquiry",
+          "detail": "Inbox · Received"
+        },
+        {
+          "icon": "clock",
+          "title": "Intake form pending",
+          "detail": "Task · Action due"
+        },
+        {
+          "icon": "calendar",
+          "title": "Kickoff unscheduled",
+          "detail": "Calendar · Awaiting reply"
+        }
+      ]
+    },
+    {
+      "id": "organize",
+      "layout": "core",
+      "duration": 3,
+      "section": "Onboarding automation",
+      "headline": [
+        "ONE CLEAR",
+        "STARTING POINT."
+      ],
+      "support": "Capture every request in one place."
+    },
+    {
+      "id": "route",
+      "layout": "flow",
+      "duration": 3,
+      "section": "Client workflow",
+      "headline": [
+        "MOVE EACH",
+        "CLIENT FORWARD."
+      ],
+      "support": "Assign the next action automatically.",
+      "items": [
+        {
+          "icon": "mail",
+          "title": "Intake received",
+          "detail": "Capture client details"
+        },
+        {
+          "icon": "contact",
+          "title": "Owner assigned",
+          "detail": "Route to the right person"
+        },
+        {
+          "icon": "calendar",
+          "title": "Kickoff scheduled",
+          "detail": "Confirm the next step"
+        }
+      ]
+    },
+    {
+      "id": "call",
+      "layout": "close",
+      "duration": 3,
+      "headline": [
+        "AUTOMATION ERA"
+      ],
+      "support": "A new ERA of working smarter.",
+      "cta": "BOOK A DISCOVERY CALL",
+      "url": "automationera.netlify.app",
+      "join": "signal"
+    }
+  ]
+}
